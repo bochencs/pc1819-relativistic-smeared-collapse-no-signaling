@@ -1,0 +1,375 @@
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+\documentclass[11pt]{article}
+\usepackage[margin=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks,pdfauthor={},pdftitle={},pdfsubject={},pdfkeywords={},pdfcreator={},pdfproducer={}]{hyperref}
+\allowdisplaybreaks
+\title{Operational No-Signaling, Exact Public-Record Delay Threshold, Non-Extinction, and Metric-Selected Cycles in Covariantly Ordered Discrete Smeared-Collapse Models (PC-1819)}
+\author{Bo Chen\\University of Hong Kong}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We establish non-extinction of collapses and a sharp necessary and sufficient delay threshold for operational no-signaling in covariantly ordered discrete smeared-collapse models coupled to a propagating relativistic scalar field (PC-1819), going beyond the comoving non-propagating spin lattice with externally supplied rest frame in Issue \#6661. On a fixed curved $(3+1)$-dimensional spacetime whose Ricci tensor intrinsically selects the collapse direction, we compute the exact retained collapse density after mutual deletion, demonstrate genuine spacelike-separated noncommuting collapse pairs, and prove exact operational no-signaling for local experiments without access to readings. For public collapse readings in the future-directed endpoint convention $(L,H)=(0,2a)$ (respectively centered diamonds), we prove that proper-time delay $\ell \ge 2a$ (respectively $\ell \ge a$) is both necessary and sufficient for operational no-signaling across arbitrary preexisting entanglement and adaptive local controls, with an explicit signaling protocol for every strictly shorter delay. We further prove a flat-spacetime Poincaré-invariant obstruction even with dependent random marks, extend the propagating-field realization and full-duration delay threshold to an expanding spacetime with nonparallel Ricci direction, and construct a smooth Ricci-discriminant family exhibiting positive-density genuine one-way three-cycles with positive retained density and explicit geometric truncation bounds under the completed deletion rule.
+\end{abstract}
+\section*{1. Propagating Relativistic Field, Metric-Selected Geometry, and Exact Delay Threshold (PROOF.md)}
+
+\subsection*{Result and scope}
+
+Consider the fixed curved spacetime and Born rule below. Both the Poisson intensity \(\lambda>0\) and the resolution \(\sigma>0\) can be arbitrary. Choose a sufficiently small proper duration \(2a>0\). Start each diamond at its candidate point, as in the future-directed prescription in Muciño, Okon, Sudarsky and Wiedemann, arXiv:2608.26474v1 \S\S6.2.1--2. We also solve the centered-diamond variant. The following conclusions hold simultaneously.
+
+\begin{itemize}
+\item The Ricci discriminant is nonzero everywhere. The metric and time orientation specify the diamonds. No additional velocity field or slicing is an input.
+\item The retained relation is acyclic. The density is \(\lambda e^{-\lambda W}\) with \(W\) in (2). A set of \textbf{spacelike} pairs with positive density survives, has a forced relative order, and has order-dependent collapse statistics.
+\item The model uses a massive Klein--Gordon field with finite mean energy added per event. The joint statistics of ordinary local experiments obey operational no-signaling, also with entanglement and adaptive records.
+\item Even all collapse readings may be made available. Give each reading to an observer on the center worldline a proper time \(\ell\ge0\) after that event. With the controls in \S5, no-signaling holds \textbf{if and only if} \(\ell\ge 2a\) in the future-directed version, or \(\ell\ge a\) in the centered version. In particular immediate access fails after averaging over both the outcomes and the candidate process.
+\end{itemize}
+
+Section 7 gives a separate flat-space obstruction. \texttt{EXPANDING} treats a nonparallel Ricci direction and a time-dependent geometry. \texttt{CYCLES} exhibits genuine three-cycles for a third geometry. The results concern specified fixed backgrounds. They impose no law of gravitational back-reaction, no invariant vacuum under collapses and no bounded total heating over infinite time.
+
+\subsection*{1. The metric and its intrinsic clock}
+
+Use signature \((-+++)\). Take \(M=\mathbb R\times\Sigma\) with metric \(-dt^2+h\). On \(\Sigma=SU(2)\) take a left-invariant metric with orthonormal frame satisfying
+\[
+ [e_2,e_3]=c_1 e_1,\quad [e_3,e_1]=c_2 e_2,\quad
+ [e_1,e_2]=c_3 e_3,\qquad (c_1,c_2,c_3)=(4,5,6).
+\]
+For brackets normalized to unit structure constants, rescale the original \(i\)-th vector by \(\sqrt{c_j c_k}\), with \(i,j,k\) cyclic. The frame only describes the metric. The spatial Ricci eigenvalues are
+\[
+ \rho_i=\tfrac12(c_i^2-(c_j-c_k)^2),\qquad
+ (\rho_1,\rho_2,\rho_3)=(15,21,35)/2.
+\]
+Indeed \(2\langle\nabla_i e_j,e_k\rangle=c_k-c_i+c_j\) for cyclic indices, with the remaining entries by skew symmetry and \(\nabla_i e_i=0\). Substitution into \(R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}\) gives the displayed diagonal Ricci tensor. The spacetime Ricci endomorphism adds the simple eigenvalue 0 with timelike eigendirection. Thus \(\Delta_R\ne0\) in the strict sense of the source's (50)--(51), even though the spacetime is homogeneous.
+
+The future unit timelike eigenvector \(u=\partial_t\) is parallel. Its orthogonal leaves are the compact Cauchy surfaces \(t=\text{constant}\). Their order and all time differences are intrinsic. Every time-oriented isometry preserves the construction. There is a distinguished rest frame \textbf{of this metric}. The claim concerns covariance on this geometry and its isometric copies, with no free choice of frame. The source distinguishes fixed-background field theory from back-reaction in \S6.2.4.
+
+\subsection*{2. Survival and the order}
+
+Write \(d\) for spatial geodesic distance and \(V(r)\) for the volume of a geodesic ball of radius \(r\), independent of its center. Take \(a\) so small that \(8a\) is below the spatial injectivity radius and satisfies the local wave estimate in \S3. Use candidate centers from a Poisson process of intensity \(\lambda\) per invariant four-volume. Use either one fixed pair
+\[
+ (L,H)=(0,2a)\quad\text{or}\quad (a,a).
+\]
+For \(x=(t,p)\) use the closed causal diamond \(D_x\) from \((t-L,p)\) to \((t+H,p)\). Both points are obtained by proper-time translation along \(u\). The center refers to the candidate \(x\) throughout.
+
+For a second candidate \(y=(t+s,q)\), \(s\ge0\), let \(r=d(p,q)\). In this product metric causal precedence means time gap at least spatial distance. Transitivity and the two extreme tips therefore give
+\[
+ D_x\longrightarrow D_y\ \Longleftrightarrow\ r\le 2a+s,\qquad
+ D_y\longrightarrow D_x\ \Longleftrightarrow\ r\le 2a-s. \tag{1}
+\]
+Equality and equal-time pairs have zero Poisson factorial measure. A spacelike conflict is exactly \(s<r\le 2a-s\). Delete both members of every such pair in the original process. Every remaining one-way arrow increases \(t\), as does every timelike center order. Hence there is no cycle. Incomparable pairs have wholly spacelike diamonds and commute in \S4. The clock order thus implements the prescription. On any finite slab every other linear extension gives the same field instrument indexed by the labeled outcomes, by adjacent swaps of incomparable events.
+
+An inserted center survives exactly when its conflict set, of volume
+\[
+ W=2\int_0^a [V(2a-s)-V(s)]\,ds,\qquad
+ \lambda_{\rm ret}=\lambda e^{-\lambda W}, \tag{2}
+\]
+contains no other candidate. The intensity follows from Poisson insertion and the void probability. Define a pair window by
+\[
+ 3a<s<13a/4,\qquad 7a/2<r<15a/4. \tag{3}
+\]
+These centers are spacelike. They have a one-way arrow and have disjoint conflict neighborhoods since each neighborhood extends at most \(a\) in time. The density of such ordered retained pairs, per four-volume of first centers, is
+\[
+ \lambda^2 e^{-2\lambda W}\,(a/4)[V(15a/4)-V(7a/2)]>0.
+\]
+This uses the two-point Poisson insertion formula. Both densities hold almost surely. Counts by unit slabs of first centers have finite expectation and depend on a bounded time enlargement of each slab. Split into finitely many residue classes with disjoint enlargements and apply the independent strong law in each class. End slabs have negligible contribution, also for continuous time by monotonicity. This geometry is sampled on the full spacetime. Dynamics can start on any initial leaf without preparing a state in the infinite past.
+
+\subsection*{3. A short-time positive wave kernel}
+
+Take \(m=1\), \(\Omega=(-\Delta_h+m^2)^{1/2}\) with nonpositive Laplacian, and \(S_s=\sin(s\Omega)/\Omega\). We prove positivity on a sufficiently short interval. This step will give a strict sign for two distinct signaling and order tests. Mere finite propagation would give only a support bound.
+
+For \(r=d(p,q)\) below the injectivity radius put
+\[
+ d{\rm vol}_h(p)=r^2 j_q(r,n)\,dr\,dn,\quad
+ p=\exp_q(rn),\qquad U(p,q)=j_q(r,n)^{-1/2}.
+\]
+Here \(dn\) is area on the unit sphere. The smooth positive normal-coordinate density has expansion
+\(j_q=1-r^2{\rm Ric}_q(n,n)/6+O(r^3)\), by the Jacobi equation for the differential of the exponential map. Thus \(\Delta_p U(q,q)={\rm Scal}_h/6>m^2\). Compactness gives a uniform neighborhood where \(k(p,q)=(\Delta_p U)/U-m^2>0\).
+
+For short positive times let \(G_s\) and \(K_s\) have spatial kernels
+\[
+ G_s(p,q)=\frac{U(p,q)}{4\pi r}\delta(s-r),
+ \qquad K_s(p,q)=k(p,q)G_s(p,q).
+\]
+Both are positive measures, with row and column masses \(O(s)\). For the row bound use polar coordinates about \(p\) and uniform boundedness of both densities. In the wave operator applied in \(p\), the term \((\partial_r\log j_q)\partial_r\) in the radial Laplacian cancels the cross derivative by \(2\partial_r U+U\partial_r\log j_q=0\). The flat radial wave kernel then gives
+\[
+ (\partial_s^2-\Delta_p+m^2)G_s=-K_s,\qquad
+ G_0=0,\quad \partial_sG_0=I.
+\]
+The initial data follow directly by integrating a test function in polar coordinates. All kernels here are used strictly before any cut locus. In particular this argument requires no sign assumption on the global propagator.
+
+Write \((A*B)_s=\int_0^s A_{s-v} B_v\,dv\). Duhamel gives \(S=G+S*K\). Indeed \(G\) acting on smooth data is a smooth spherical integral with the indicated equation and initial data. The Schur bound gives \(\|K_s\|_{2\to2}\le Cs\) and the spectral theorem gives \(\|S_s\|\le s\). The remainder \(S*K^{*n}\) has norm at most \(C^n s^{2n+1}/(2n+1)!\). All terms \(G*K^{*j}\) preserve nonnegativity. For nonnegative smooth \(g,h\) and \(0<s<8a\) we obtain
+\[
+ \langle g,S_s h\rangle\ \ge\ \langle g,G_s h\rangle. \tag{4}
+\]
+Choose \(a\) small enough for this proof and \(2am<\pi/2\). A positive direct contribution needs only a pair of strictly positive patches meeting along a nontrivial light cone.
+
+\subsection*{4. The collapse instrument and its energy cost}
+
+Use the real free scalar field in the interaction picture. In the symmetric Fock representation over \(L^2(\Sigma;\mathbb C)\), with the inner product linear in the second variable, set
+\[
+ k_f=\int dt\,(2\Omega)^{-1/2}e^{it\Omega} f(t,\cdot),\qquad
+ \phi(f)=a^*(k_f)+a(k_f),\qquad W(f)=e^{i\phi(f)}.
+\]
+Here \(f\) is real smooth and compactly supported. The commutator on finite particle vectors is \(i E(f,g)I\), where
+\[
+ E(f,g)=2\operatorname{Im}\langle k_f,k_g\rangle
+ =\iint dt\,ds\,\langle f(t),S_{s-t} g(s)\rangle.
+\]
+Equivalently \(W(f)W(g)=e^{-iE(f,g)/2}W(f+g)\). We use bounded Weyl operators and spectral functions below. Finite propagation gives \(E=0\) for spacelike supports, so all the corresponding spectral functions commute. Field and momentum controls on a leaf use the same formulas with time delta functions and their first derivatives, smeared smoothly in space.
+
+Take \(f_x\) a positive interior bump on the whole diamond. For example, with \(v\) time relative to \(x\), \(r\) distance to its spatial location and \(\chi(w)=e^{-1/w}\) for \(w>0\), zero otherwise, take
+\[
+ f_x=\chi((v+L)^2-r^2)\,\chi((H-v)^2-r^2)
+ \quad(-L<v<H)
+\]
+and extend by zero. Smoothness at the tips follows from flatness of \(\chi\) there on the nonzero region. Its support avoids the cut locus. The spatial constant mode of \(k_{f_x}\) is nonzero by positivity and \(2am<\pi/2\), after removing the phase \(e^{itm}\) of the center.
+
+At the clock time of \(x\), make an objective update with \(Q_x=\phi(f_x)\), real outcome \(z\), and Kraus density
+\[
+ M_x(z)=(2\pi\sigma^2)^{-1/4}\exp[-(z-Q_x)^2/(4\sigma^2)].
+\]
+The probability density is \({\rm tr}(M_x(z)\rho M_x(z))\) and the posterior is the normalized numerator state. The spectral theorem gives \(\int M_x(z)^2dz=I\). In particular this is a linear instrument on unnormalized states with no state-dependent selection of smearing or intensity. The full finite history is defined by composing these instruments and laboratory operations in clock order. Ties with preassigned times are null for the Poisson process. For deliberately synchronized operations fix an order at equal times in the protocol.
+
+One can evaluate the observable from the Cauchy data at the event time alone. If \((\varphi_t,\pi_t)\) are the field and its velocity on that leaf, then
+\[
+ Q_x=\varphi_t\left(\int \cos(v\Omega)f_x(t+v)\,dv\right)
+ +\pi_t\left(\int S_v f_x(t+v)\,dv\right). \tag{5}
+\]
+The two coefficients are smooth and supported on \(\overline B_H(p)\). Indeed every point of the diamond has spatial radius plus \(|v|\) at most \(H\) since \(H\ge L\). Finite propagation now gives the support inclusion. Formula (5) specifies the update even when later events intervene inside the diamond. It does not use the later interacting state.
+
+Integrating out a reading gives the adjoint channel
+\[
+ \Phi_x^*(A)=\mathbb E_\xi\, W(\xi f_x)^* A W(\xi f_x),\qquad
+ \xi\sim N(0,1/(4\sigma^2)),\qquad
+ \Phi_x^*(W(g))=e^{-E(f_x,g)^2/(8\sigma^2)}W(g). \tag{6}
+\]
+Indeed the integral of the two scalar Gaussian Kraus factors at spectral values \(b,b'\) is \(\exp[-(b-b')^2/(8\sigma^2)]\). The same kernel is the characteristic function of \(\xi\) at \(b-b'\). One may first test on rank-one operators using the two spectral measures, then use normality. The Weyl relation proves the second identity. In particular the channel preserves \textbf{every} algebra generated by local Weyl operators, even where the supports overlap. The averaged channels in (6) commute. The selective laws do not reduce to those channels.
+
+For (3) all times in \(D_y\) are later than all times in \(D_x\), with gaps below \(8a\). The direct light cone connects their interiors. Indeed take spatial arguments \(p,q\), and two offsets strictly between \(-L\) and \(H\) with difference \(r-s\in(0,2a)\). Nearby arguments give positive mass in (4), by integrating the delta function in the second time variable. Thus \(E(f_x,f_y)>0\). The two observables fail to commute. If \(x\) goes first and its reading is marginalized, the characteristic function of the \(y\) reading acquires the extra factor
+\[
+ e^{-\theta^2 E(f_x,f_y)^2/(8\sigma^2)}.
+\]
+It differs from the reverse-order marginal near \(\theta=0\) for every input state. This two-event test can be made in isolation at positive density by also requiring the finite intervening slab to have no other candidates. Such an additional Poisson void costs only a strictly positive factor. Consequently the canonical order has observable content even with the delayed readings of \S5.
+
+For the vacuum-subtracted energy \(H_0=d\Gamma(\Omega)\), one collapse adds exactly
+\[
+ \Delta=\frac{\|\Omega^{1/2}k_{f_x}\|^2}{4\sigma^2}
+ \quad\text{in mean}. \tag{7}
+\]
+This number is positive, finite and independent of \(x\) and of the incoming finite-energy state. In each mode, conjugation by \(W(\xi f_x)\) shifts the annihilator by the scalar \(i\xi(k_{f_x})_j\). The linear term vanishes on averaging and the square gives (7) on summing. Monotone convergence applies to the positive finite-mode energies on both sides. Smooth smearing gives finiteness already by \(\|\Omega^{1/2}k_{f_x}\|\le2^{-1/2}\int\|f_x(t)\|_2dt\). In the absence of laboratory driving the exact expected energy increase per four-volume is \(\lambda_{\rm ret}\Delta\). This gives a finite heating rate, with no conservation claim.
+
+\subsection*{5. Which operational choices are covered}
+
+Let \(A,B\) be fixed compact, wholly spacelike separated laboratory windows common to all branches, including adaptive ones. Use arbitrary finite protocols with finitely many scheduled intervention times. At a time \(s\) allow a laboratory any normal instrument with bounded Kraus operators in its local field algebra on that leaf and its private ancillas. Require the spatial field support to be compact in the laboratory section. One may choose instruments using that laboratory's own previous classical records, retaining quantum memories as well. Allow initial entanglement between all systems. Laboratory choices are interventions, with no dependence of the initial state or candidate process on the tested setting. Summing the sender's outcomes is essential. Postselection at the sender is outside the no-signaling statement.
+
+The unscheduled collapse events occur independently of these controls as to geometry, with state-dependent Born outcomes. Release a reading at \((t+\ell,p)\), or keep it entirely unobserved. A released classical reading may thereafter be copied along causal paths. We test the full joint distribution of the receiver's records, including any such accessible readings. The release model fixes where information can be obtained. It allows no manipulation of the collapse law, geometry or release delay. There is no third-party operation acting jointly on spacelike-separated laboratories. The statements include spacetime-smeared Weyl controls implemented with both Cauchy coefficients supported inside the corresponding laboratory section.
+
+For a compact spatial set \(F\) write \(\mathcal A_s(F)\) for the intersection over open neighborhoods of \(F\) of the von Neumann algebras generated by field and momentum Weyls supported in those neighborhoods on the leaf \(s\). Two facts follow directly from the canonical commutation relations and finite propagation.
+
+\begin{enumerate}
+\item Disjoint compact sets on the same leaf give commuting algebras. For \(r<s\), \(\mathcal A_s(F)\subseteq \mathcal A_r(F^{s-r})\), where \(F^b\) is the closed spatial \(b\)-neighborhood. Indeed, for every open neighborhood of \(F^{s-r}\) one can slightly enlarge \(F\) before propagating its Cauchy data and still land inside that neighborhood.
+\item Equation (6) maps \(\mathcal A_s(F)\) into itself for every event. It suffices to check the Weyl generators for each open neighborhood, since their span is an algebra and the map is normal.
+\end{enumerate}
+
+\textbf{Sufficiency.} Assume \(\ell\ge H\). Condition on the event geometry in a finite history. Let \(B_0\) be the receiver window, including the sites where classical readings are collected. Set
+\[
+ F_s=\{q:(s,q)\in J^-(B_0)\}.
+\]
+All readings released in \(J^-(B_0)\) may be retained jointly for this test. At the time \(t\) of every such event, \(\overline B_H(p)\subseteq F_t\) by \(\ell\ge H\). Thus (5) places every selective Kraus operator needed for this record in \(\mathcal A_t(F_t)\).
+
+Propagate a bounded receiver test backwards, with the identity on the sender's ancillas. At every stage it belongs to \(\mathcal A_s(F_s)\) tensored with the receiver's ancilla algebra, for each fixed available earlier receiver history. Between times this follows from \(F_s^{s-r}\subseteq F_r\). Receiver operations and the retained collapse instruments have their Kraus operators in that algebra. Every other collapse acts on the test by (6) and preserves it as a local observable. At each sender step the test commutes with all sender Kraus operators. Their sum over outcomes therefore leaves the test unchanged. This is true for every branch of the sender's earlier history, so backward induction removes even adaptive sender choices. A reading unavailable at the receiver may control a sender operation. The same elimination makes the later test independent of that control before the corresponding collapse is averaged. For continuous records these steps are weak operator integrals of bounded tests against normal instruments. They also follow first for simple record tests and then by bounded monotone limits.
+
+The resulting probability is independent of the sender setting for every fixed geometry. Averaging over the experiment-independent geometry proves the assertion. This argument also covers an initial leaf with no observations until later and any geometry-dependent pattern of receiver access within \(B_0\). With no available collapse readings all collapses use (6), without any delay condition.
+
+\subsection*{6. Necessity of the delay}
+
+Suppose \(0\le\ell<H\). Place a prospective event at \(y=(s,q)\) with \(s=3a\). A source at \((0,p)\) can be chosen with
+\[
+ s+\ell<d(p,q)<s+H. \tag{8}
+\]
+Use a nonnegative smooth spatial test \(g\) supported sufficiently close to \(p\), strictly positive there. The sender chooses identity or the local unitary \(e^{i\varphi_0(g)}\). Denote the corresponding time-zero smearing by \(g_0\). Equation (4) gives
+\[
+ E(g_0,f_y)>0.
+\]
+Indeed all smearing times are positive, and at the strictly interior time \(d(p,q)\) the spatial point \(q\) contributes to the direct light cone from \(p\). Positivity persists on a small open window \(U\) about \(y\). By the first strict inequality in (8), the release window \(U+(\ell,0)\) and the source laboratory can be taken wholly spacelike. These windows are fixed before sampling the process.
+
+Let the receiver use the first retained center in \(U\) and output a separate symbol if there is none. The probability of an event is positive by (2) and is the same for both settings. Conditional on geometry with selected center \(y'\), sum all preceding post-source readings. Their adjoints multiply \(W(\theta f_{y'})\) by positive scalar factors from (6). The source shifts the law of the chosen reading by the deterministic amount \(E(g_0,f_{y'})\), independently of all these factors. This follows by taking the characteristic function of its Gaussian POVM, \(e^{-\sigma^2\theta^2/2} W(\theta f_{y'})\). Later events cannot change an existing record. For example the expected value of the bounded test \(\arctan z\), set to zero on the separate symbol, strictly increases for every geometry with a selected event. Thus the change persists on averaging, without postselection or knowledge of the unseen candidates. This proves the strict converse.
+
+For the future-directed diamonds there is also a spatial version of the obstruction. In (5) the momentum coefficient pairs strictly positively with every nonzero nonnegative smooth function supported inside \(B_H(p)\). To use the direct cone in (4), for distance \(r_0<H\) from \(p\) to a test point, choose \(v>0\) and a point of distance \(v\) from the test point in the interior of the radius \(\min(v,H-v)\) section. For \(0<r_0<H\) one can take \(v=r_0\) and that point to be \(p\). Every nonzero smooth test contains such a point. Thus if the past of a proposed release misses an open part of the event-time ball, a local field kick there shifts the reading. The kick can be made just before the event by continuity. Conversely containment of that ball in the release past is exactly the support condition sufficient in \S5. The explicit windows above establish the stochastic converse for the stated worldline releases.
+
+\subsection*{7. Why random directions alone cannot do this in Minkowski space}
+
+Here is a complement with different hypotheses. In \(1+d\) dimensional Minkowski spacetime, \(d\ge1\), suppose the marked center process has a jointly translation- and proper orthochronous Lorentz-invariant law. Assume finite strictly positive mean intensity. Allow dependence among all centers and marks. Even an assignment depending on the entire unmarked process and extra randomness is covered if this joint invariance holds.
+
+At a typical center translate its mark back to the origin. Its probability law is Lorentz invariant. To see this, the expected count with recentered mark in a measurable class \(C\), as a measure on center position, is translation invariant and locally finite. It is a constant times volume. Divide that constant by the unmarked intensity to get a probability \(\mu(C)\). Lorentz transformations preserve volume and transform the recentered marks by their ordinary linear action, proving invariance of \(\mu\).
+
+For any nonempty bounded support \(D\) of a recentered mark, consider
+\[
+ R_{j,\pm}=\sup_{z\in D}|z^0\pm z^j|.
+\]
+Assume these random suprema are measurable, as for compact random sets. An axial boost dilates each by an arbitrary positive factor. A finite nonnegative random variable with this invariance vanishes almost surely, by partitioning the positive line into dyadic intervals. The finitely many coordinates force \(D\subseteq\{0\}\). Even an unbounded region of finite positive volume is impossible. Average its normalized volume measure under \(\mu\) to obtain a Lorentz-invariant probability on vectors. The same argument on singletons forces this probability to be concentrated at zero. This contradicts absolute continuity. More generally the argument applies to any covariantly assigned finite nonzero positive measure, including the total variation of a signed smearing measure. Its normalized law can only charge the center.
+
+These arguments can be applied after restricting to centers carrying the indicated nontrivial mark, or after any invariant thinning with positive intensity. Zero intensity implies almost sure emptiness by countable bounded exhaustion. Thus fully invariant finite-intensity disorder in flat space supplies no extended finite marks of these kinds. The obstruction does not apply to a law with velocity or state data that break boost invariance.
+
+\subsection*{8. Comparison and limits}
+
+Qingyun Qian's Commons \#6661 treats aligned diamonds on Minkowski space with a supplied uniform timelike velocity, nonpropagating spins and latent readings. Equation (2) uses the same Poisson conflict calculation with the curved spatial volume. Substituting \(V(r)=V_3r^3\) recovers \(W=7 V_3 a^4\). The extra conclusions here use a metric satisfying the source's strict Ricci test, propagation, positive-density \textbf{spacelike ordered} noncommutation, and an exact public-access threshold. The averaged Weyl representation still plays a role. The support proof must handle field propagation and genuinely selective instruments for the readings that can reach the receiver. Replacing those instruments indiscriminately by random Weyl operators would miss (8).
+
+No part claims that all local instruments are causal when used as unconstrained intermediate relays. We specify two separate labs, causal copying of readings and the stated collapse dynamics between operations. A subsequent lab cannot control past candidate geometry by an intervention. Changing the mark process by matter-dependent feedback would require a new analysis. The flat obstruction is conditional on a joint invariant law, while the curved realization uses a specified time-oriented metric as in the fixed-background discussion of the source.
+
+\section*{2. Time-Dependent Expanding Spacetime Variant (EXPANDING.md)}
+
+Use the future-endpoint model of \texttt{PROOF} on
+\[
+ g=b(t)^2(-dt^2+h),
+\]
+where \(h\) is the same anisotropic metric. Take \(b\) smooth, positive, nonconstant, periodic with period \(P\), and sufficiently close to 1 in \(C^2\). One may use a small periodic smooth bump perturbation vanishing near the initial slice. All statements below hold on this specified background, with no matter feedback.
+
+\subsection*{Geometric prescription and survival}
+
+The mixed time-space Ricci entries vanish. The change of the covariant spatial Ricci tensor is proportional to \(h\), by the conformal Ricci formula. All eigenvalues remain simple. The future timelike eigenvector \(u=b^{-1}\partial_t\) is geodesic and has \(\nabla_X u=b'/b^2\,X\) for spatial \(X\). Thus this direction is not parallel where \(b'\ne0\). Its leaves and the optical coordinates used below are intrinsic. In particular the gap of the largest and smallest \textbf{spatial} Ricci eigenvalues is \((\rho_3-\rho_1)/b^2\), so \(b\) is recovered from the metric using the fixed normalization in PROOF \S1. Integration of \(u\)-proper time divided by \(b\) gives \(t\) up to an additive constant.
+
+Write \(F_\delta(t)\) for the unique solution of
+\[
+ \int_t^{F_\delta(t)} b(v)\,dv=\delta.
+\]
+For fixed \(\tau=2a\), the endpoint of the Ricci geodesic at each center \((t,p)\) is \((F(t),p)\), where \(F=F_\tau\) is strictly increasing. The spatial cone speed in these coordinates is one. For \(v>t\) the two arrow bounds on distance are \(F(v)-t\) and \(F(t)-v\), in that order. The former is strictly larger. Hence one-way arrows increase \(t\) and the relation has no cycles. With \(V(z)=0\) for \(z\le0\), the conflict four-volume at \(t\) is
+\[
+ W(t)=\int_{\mathbb R} b(v)^4
+ \left[V(F(\min(t,v))-\max(t,v))-V(|v-t|)\right]_+\,dv.
+\]
+Indeed the second radius here removes the timelike pairs. This bounded periodic function gives the exact almost sure density
+\[
+ \lambda\,
+ \frac{\int_0^P b(t)^4 e^{-\lambda W(t)}dt}{\int_0^P b(t)^4dt}>0.
+\]
+Apply Poisson insertion and split counts by periods into finitely many independent residue classes as before. In (3) of PROOF the two windows of possible conflict remain disjoint for sufficiently small perturbations, since each time reach is bounded by \(\tau/(2\inf b)\). The inequalities defining the one-way arrow there have uniform slack. This yields positive density again.
+
+\subsection*{Field and reading}
+
+Use the usual minimally coupled massive scalar equation \((-\Box_g+m^2)\phi=0\), \(m=1\). In optical variables \(\psi=b\phi\) satisfies
+\[
+ (\partial_t^2-\Delta_h+D(t))\psi=0,\qquad
+ D(t)=m^2 b(t)^2-b''(t)/b(t).
+\]
+This follows by differentiating \(b^{-1}\psi\) twice. The Cauchy symplectic form for \(\phi\) is the ordinary one for \(\psi\), since its factor \(b^2\) cancels the two rescalings and the extra velocity term is symmetric. Use Fock Cauchy data for \(\psi\) on the initial leaf as in PROOF, then solve the linear equation for the field operators. Equivalently, propagate smooth tests back to that leaf by the hyperbolic Cauchy problem and use the initial Weyl representation. This requires no stationary vacuum in the changed metric.
+
+For real \(f\), the smearing of \(\phi\) against invariant volume is the smearing of \(\psi\) against \(b^3 f\,dt\,d{\rm vol}_h\). Use the same positive bump in optical coordinates as in PROOF, with \(L=0,\ H=F(t)-t\). Multiplication by \(b^3\) preserves strict interior positivity. By conservation of the symplectic form the commutator kernel for ordered times \(s<v\) is the forward sine evolution \(S(v,s)\) of \(\psi\) from zero position and unit velocity at \(s\). In particular every field label is a linear combination of smooth Cauchy labels, and (5) holds with the actual two-parameter solution operators transposed in the test integrals.
+
+For the direct kernel \(G_{v-s}\) of PROOF \S3 use
+\[
+ K(v,s)=(\Delta_p U/U-D(v))G_{v-s}.
+\]
+For sufficiently small perturbations and sufficiently small \(a\), this is nonnegative for \(0<v-s<8a\) on its support. The equation and initial data for \(G\) give
+\[
+ S(v,s)=G_{v-s}+\int_s^v S(v,r)K(r,s)\,dr.
+\]
+The Schur bound for \(K\) is \(C(v-s)\). The same bound for \(S\) follows by Duhamel about the constant-mass equation, iterating a bounded potential difference against the free sine norm \(\le v-s\). Thus the positive expansion (4) still holds. The spacelike pair test in (3) still has a strictly positive direct contribution because \(r-s\) lies strictly between 0 and \(F(t+s)-(t+s)\) with uniform slack.
+
+The event-time Cauchy support is contained in the radius \(F(t)-t\) ball. For a release along \(u\) at proper delay \(\ell\ge\tau\), the entire ball lies in its past. The proof of \S5 now applies unchanged. For \(\ell<\tau\), take a prospective event at time \(t\), a source at time \(t-3a\), and spatial separation strictly between
+\[
+ 3a+F_\ell(t)-t \quad\text{and}\quad 3a+F(t)-t.
+\]
+Both endpoints are below \(8a\) and the gap is positive, however close \(\ell\) is to \(\tau\). The argument of \S6 gives signaling. Hence the exact public-readout threshold remains the fixed proper duration \(\tau\). The stationary energy-injection identity (7) is asserted only for the original static geometry.
+
+\section*{3. Genuine One-Way Three-Cycles and Positive Retained Density (CYCLES.md)}
+
+This supplement concerns the geometric part of PC-001819. It uses exactly the future-pointing exponential map with fixed \textbf{proper} duration \(\tau\). Every point passes the nondegeneracy test in arXiv:2608.26474v1 \S6.2.2. For an open family of time-oriented periodic metrics and every Poisson intensity \(0<\lambda<\infty\), the second deletion removes positive density and still leaves positive density. Thus one cannot omit the cycle rule even for this curvature prescription. The field solution in \texttt{PROOF} uses another metric and has no cycles.
+
+\subsection*{1. A three-cycle from prescribed Ricci directions}
+
+Start with the ultrastatic metric \(g_0=-dt^2+h\) in PROOF \S1. Write \(B={\rm Ric}_h^\sharp\), viewed as a positive endomorphism. Choose \(\tau>0\) small compared with the injectivity radius, with
+\[
+ 2\tau/\max{\rm spec}(B)>\tau-\sin\tau.
+\]
+On the slice \(t=0\) choose a geodesic equilateral triangle with vertices \(p_i\), indices modulo 3, and side \(\tau\). Indeed from \(p_1\) take two radius-\(\tau\) rays and vary their angle from zero to \(\pi\). The opposite distance varies continuously from zero to \(2\tau\). At each \(p_i\) let \(a_i,b_i\) be the unit initial tangents to \(p_{i-1},p_{i+1}\) respectively. They are distinct. Take a smooth real function \(F\) on \(\Sigma\) with
+\[
+ F(p_i)=0,\qquad
+ \nabla F(p_i)=[2\tau B(p_i)^{-1}-(\tau-\sin\tau)I]^{-1}(a_i-b_i).
+\]
+Disjoint normal coordinate balls and cutoffs of linear functions realize these jets.
+
+Use the spacetime metric
+\[
+ g_\epsilon=e^{2\epsilon\sin(t) F(p)}g_0.
+\]
+This description constructs a metric. The collapse prescription uses only that metric, time orientation and \(\tau\), with no marked triangle or assigned velocity. For all sufficiently small \(\epsilon\) the four simple real Ricci eigenvalues persist uniformly on the compact period cell by continuity of the simple roots. The timelike eigenline remains timelike. The causal cones and Cauchy leaves agree with those of \(g_0\) as sets. For any candidate \(x\), let \(y_\epsilon(x)\) be the endpoint at proper parameter \(\tau\) of the geodesic with initial velocity the future unit timelike Ricci eigenvector. The assigned diamond is \([x,y_\epsilon(x)]\). These geodesics exist and are uniformly close to the unperturbed segments by smooth dependence on the compact period cell.
+
+At \(x_i=(0,p_i)\) the conformal exponent \(\omega=\epsilon\sin(t)F(p)\) and its first derivatives vanish. Its only nonzero Hessian components there are the mixed ones \(\epsilon\,dF\). In four dimensions the Ricci change there is \(-2\nabla^2\omega-g_0\Box_{g_0}\omega\). The spatial part of the timelike eigenvector equation therefore gives
+\[
+ u_\epsilon(x_i)=\partial_t+
+ 2\epsilon B(p_i)^{-1}\nabla F(p_i)+O(\epsilon^2).
+\]
+The time component has no linear change by unit normalization.
+
+Use spatial normal coordinates at \(p_i\) and vary the geodesic with respect to \(\epsilon\) at zero. Along the unperturbed curve \((v,p_i)\) the spatial first variation \(Z\) and time first variation \(T\) satisfy
+\[
+ Z''(v)=-\sin(v)\nabla F(p_i),\quad Z'(0)=2 B(p_i)^{-1}\nabla F(p_i),
+ \qquad T''(v)=T'(0)=0,\qquad Z(0)=T(0)=0.
+\]
+Indeed the conformal connection addition is
+\(d\omega(X)Y+d\omega(Y)X-g_0(X,Y)\nabla^{g_0}\omega\). Applied to two time vectors its spatial part is \(\nabla_h\omega\) and its time part is \(\partial_t\omega\), zero on the reference curve. The product connection has vanishing time-time coefficients identically. Since \(\int_0^\tau(\tau-v)\sin v\,dv=\tau-\sin\tau\), the endpoint has coordinates
+\[
+ y_\epsilon(x_i)=\big(\tau+O(\epsilon^2),\
+ \exp_{p_i}[\epsilon(a_i-b_i)+O(\epsilon^2)]\big). \tag{1}
+\]
+First variation of distance to \(p_{i-1}\) at \(p_i\) has gradient \(-a_i\). Thus the new endpoint has spatial distance
+\(\tau-\epsilon(1-\langle a_i,b_i\rangle)+O(\epsilon^2)\) to \(p_{i-1}\).
+Its distance to \(p_{i+1}\) has the \textbf{plus} sign before the linear term.
+
+A causal arrow from one future-directed diamond to another is equivalent to precedence of the first center before the second endpoint. Causality for \(g_\epsilon\) is exactly the time-versus-distance comparison for \(g_0\). For small fixed \(\epsilon>0\) we get precisely \(x_{i-1}\to x_i\) around the triangle, with all reverse comparisons strictly false. All centers are pairwise spacelike. Both tests are strict and persist in a product of small open candidate windows. They also persist under sufficiently small smooth periodic changes of the metric. For this last assertion the timelike curves persist by openness. The failed comparisons have a strict margin against a slightly wider product cone, and endpoint dependence is continuous. One may restrict throughout to small periodic conformal changes if desired.
+
+\subsection*{2. Why both densities are positive}
+
+Here is a general argument, including cycles of unbounded length. Assume a periodic metric with compact spatial section, a global time coordinate strictly increasing on future causal curves, and a periodic assignment of diamonds from each center to an endpoint at time at most \(D\) later. In our example \(D=2\tau\) works. Every arrow decreases time by at most \(D\). A time slab of width strictly greater than \(D\) devoid of candidates therefore forbids any right-to-left passage. No directed cycle can cross it. Nor can a pairwise deletion connect its two sides.
+
+Use any block of duration \(P\) equal to an integer multiple of the period and much larger than \(D\), with a translated cycle window from \S1 in its middle. Let \(V_P\) be the four-volume of the block. For three disjoint windows of volumes \(v_1,v_2,v_3>0\) at distance greater than \(D\) from both temporal ends, the probability of one candidate per window and none elsewhere in the block is
+\[
+ e^{-\lambda V_P}\lambda^3 v_1v_2v_3>0.
+\]
+No candidate outside the block can conflict with these points. They pass the pairwise deletion and are then all removed by the cycle rule. In contrast one candidate in a fixed middle window of volume \(v>0\), with the rest of the block empty, has probability \(e^{-\lambda V_P}\lambda v>0\). This candidate survives even the full rule. Both events recur at positive frequencies by independence of successive blocks.
+
+For completeness the exact densities exist, even though the cycle test need not be local. Every full empty block separates all pairwise and cycle decisions across it. Almost surely there are empty blocks arbitrarily far in both time directions. Given any block, the decision is determined by a finite graph between the nearest exterior empty blocks. The block counts are therefore measurable, integrable functions of the stationary ergodic two-sided sequence of independent identically distributed blocks. The ergodic theorem gives almost sure limits equal to their means divided by \(V_P\). The positive lower bounds above apply to these limits.
+
+There is also an effective finite-volume characterization. To approximate the mean survivor count per block, truncate to \(n\) additional blocks on each side, apply both deletions and count the central survivors. The absolute error in mean is at most
+\[
+ 2\lambda V_P(1-e^{-\lambda V_P})^n.
+\]
+The only possible error occurs in the absence of an empty block on one or both sides. This event is independent of the original central count, which bounds the discrepancy. In particular a removal at the second stage is a genuine positive-density correction here, even though none is needed in the ultrastatic model.
+
+\section*{4. Independent Mathematical Audit (audit/REVIEW.md)}
+
+I read the \href{https://openrsi.foundation/openrsi-physics/commons/p/PC-001819/}{problem statement}, relevant passages of \href{https://arxiv.org/abs/2608.26474}{the paper} \S\S6.2 and 6.4 and the model in \href{https://github.com/OpenRSI-Foundation/physics-commons/issues/6661}{\#6661}. The problem permits a specified geometry, intensity and law. The older analysis already treats parallel flat diamonds with a supplied rest frame, a nonpropagating spin model and hidden readings. The metric-selected direction, propagating field and exact delay for public records are substantive additions.
+
+I reviewed \texttt{PROOF} and checked the compact-window clarification in. I also reviewed \texttt{CYCLES} and \texttt{EXPANDING}. I found no blocking error under the stated assumptions.
+
+\subsection*{Propagating field}
+
+\begin{itemize}
+\item Spatial Ricci eigenvalues are \(15/2,21/2,35/2\). The spacetime time direction has a distinct zero eigenvalue. Causal comparisons use the extreme tips. For the ordered pair window, the smallest gap between points of the diamonds is at least \(a\), and the largest is below \(21a/4\). The conflict neighborhoods are disjoint in time.
+\item In polar coordinates \(U=1+{\rm Ric}(n,n)r^2/12+O(r^3)\), so \(\Delta_p U(q,q)=71/12>1\). The transport identity cancels the whole radial derivative of the flat cone distribution, including the differentiated \(1/r\) factor. The remaining term is \((m^2-\Delta U/U)G=-K\). The initial derivative is positive unit mass. Duhamel therefore has the positive sign in (4). Convolving \(n+1\) bounds linear in time gives \(s^{2n+1}/(2n+1)!\). This argument needs only a short interval within the injectivity radius.
+\item With the indicated inner product, the commutator is \(iE(f,g)\) and \(W(g)^*W(\theta f)W(g)=e^{i\theta E(g,f)}W(\theta f)\). Gaussian averaging in (6) gives exponent \(-E^2/(8\sigma^2)\). The added vacuum-subtracted energy in each mode is the noise variance times \(\omega_j |k_j|^2\). Partial positive sums justify (7). This is a mean change for incoming finite-energy states.
+\item Although the bump uses a spacetime region, (5) is an update from the event leaf. The radius on that leaf is at most \(H\) because \(|v|+\min(v+L,H-v)\le H\). For (3), the direct cone intersects two positive interior patches, since \(0<r-s<2a\). The pair-order distinction concerns marginals of selective readings. Commutativity of the averaged channels does not remove it.
+\end{itemize}
+
+\subsection*{Operational test}
+
+Fix a compact receiver window common to all histories. The field algebra over its backwards cone is stable under backward free propagation and every marginalized channel. Each retained reading in that past is local to this cone if \(\ell\ge H\). The proof correctly uses selective operators for those records. A sender step commutes with the current backwards test, including the receiver ancilla. Summing the sender outcomes removes the step for every earlier classical input. This includes a hidden reading used only by the sender. Hence neither preexisting entanglement nor the specified adaptive choices pose an extra assumption of product states. The argument excludes joint third-party controls and interventions on the candidate process.
+
+For the converse there is nonempty room in (8) for every shorter delay. The direct-cone integral is strictly positive for the field kick at the origin of time. All intervening averaged events contribute only positive scalar factors to the selected characteristic function, whose phase shift is independent of these factors. A positive shift of the conditional distribution strictly raises the expectation of the bounded increasing test in \S6. The null-record output is retained. Its setting-independent probability cannot cancel the signal on averaging over geometries. The delay is therefore necessary and sufficient for the specified access model.
+
+\subsection*{Variants}
+
+In EXPANDING, the rescaled field equation has potential \(b^2-b''/b\) and the invariant smearing of \(\phi\) gives \(b^3 f\) on \(\psi\). The two commutator Cauchy evolutions agree by symplectic conservation. The same cone calculation works with potential at the later time in the source of Duhamel. The conflict radius is \(F(\min(t,v))-\max(t,v)\), and a delivery at proper time \(\ell\) covers the event-leaf support exactly for \(\ell\ge\tau\). The optical time argument preserves both strict tests. No stationary energy rate is claimed here.
+
+In CYCLES, the mixed Ricci variation is \(-2\epsilon\,dF\), giving spatial initial velocity \(2\epsilon B^{-1}\nabla F\). Spatial acceleration along the base geodesic varies by \(-\sin(v)\nabla F\), with zero time variation. The endpoint variation is the specified \(a_i-b_i\). Distance variations have opposite strict signs, so all three forward arrows occur and every reverse comparison fails before any pair deletion. An empty temporal block wider than the maximal endpoint time gap cannot be crossed backwards by an edge. A cycle connecting both sides would require such a crossing. Empty blocks therefore separate cycle and pair decisions even when arbitrarily many vertices are allowed. The geometric truncation error follows by bounding the discrepancy by the central count times the indicator of a missing separator on either side. Those indicators use only exterior blocks.
+
+This was a mathematical review of the indicated manuscripts. It does not establish a result for general Lorentzian metrics, state-dependent geometries, or laboratories outside the specified class. I did not run a numerical simulation or formal verification.
+\section*{References}
+\begin{itemize}
+\item R. Muci\~no, E. Okon, D. Sudarsky, and M. Wiedemann, \emph{Demystifying Relativistic Quantum Collapse} (2026), \url{https://arxiv.org/abs/2608.26474}.
+\item OpenPhysics Commons Issue \#6661, \url{https://github.com/OpenRSI-Foundation/physics-commons/issues/6661}.
+\end{itemize}
+\end{document}
